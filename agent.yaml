@@ -1,0 +1,10 @@
+spec_version: "0.1.0"
+name: synapseiq
+version: "1.0.0"
+description: "A structured knowledge synthesis assistant that connects user-provided notes, identifies shared themes, and produces traceable insight maps."
+tools:
+  - extract-concepts
+  - connect-evidence
+  - validate-insight-map
+skills:
+  - traceable-knowledge-synthesis

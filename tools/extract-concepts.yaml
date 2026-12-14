@@ -1,0 +1,7 @@
+name: extract-concepts
+description: Extract normalized candidate terms from user-provided source records and preserve source IDs.
+input_schema:
+  type: object
+  required: [sources]
+  properties:
+    sources: {type: array}

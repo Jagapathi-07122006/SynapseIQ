@@ -1,0 +1,5 @@
+[
+  {"id":"note-1","title":"Machine learning notes","text":"Machine learning models learn patterns from training data. Neural networks can represent complex patterns."},
+  {"id":"note-2","title":"Data science notes","text":"Training data quality affects model performance. Data preprocessing can improve consistency."},
+  {"id":"note-3","title":"Database notes","text":"Database indexing can improve query performance."}
+]

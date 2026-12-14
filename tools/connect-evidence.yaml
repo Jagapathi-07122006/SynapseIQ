@@ -1,0 +1,8 @@
+name: connect-evidence
+description: Group concepts that occur across multiple sources and create candidate co-occurrence links.
+input_schema:
+  type: object
+  required: [concepts]
+  properties:
+    concepts: {type: array}
+    min_shared_sources: {type: integer}

@@ -1,0 +1,9 @@
+name: validate-insight-map
+description: Validate concept and relationship records against the supplied source identifiers.
+input_schema:
+  type: object
+  required: [sources, concepts, connections]
+  properties:
+    sources: {type: array}
+    concepts: {type: array}
+    connections: {type: object}
